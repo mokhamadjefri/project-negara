@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halo Diva</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="loading">
+        <div class="hati-loading">💗</div>
+        <p> Tunggu Ya Cantikk</p>
+        <div class="area-loading">
+            <img src="asset/kucing-lope.gif" alt="kucinglope" class="kucing-loading">
+            <div class="bar-wadah">
+                <div class="bar-isi"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="kotak" id="utama">
+
+        <div id="hal-pembuka">
+            <img id="foto-diva" src="foto/foto-diva.jpg" alt="Foto Diva">
+
+            <h1 id="judul">Diva Listiyaningsih</h1>
+            <p id="pesan">Makasii udah mau buka link ini, aku mau tanya sesuatu</p>
+
+            <div class="area-tombol">
+                <button id="tombol-lanjut" onclick="lanjutkan()">Lanjutkan</button>
+            </div>
+        </div>
+
+        <div id="hal-tanya" style="display: none;">
+            <img src="asset/moca.gif" alt="foto tanya">
+            <h1 id="judul-confes">Aku Mau Tanya...</h1>
+            <p id="pesan-confes">Kamu ada perasaan ke aku gak?, meski sekecil apapun</p>
+            <div class="area-tombol">
+                <button id="tombol-ya" onclick="terima()">Adaa</button>
+                <button id="tombol-tidak" onclick="kabur()">Enggak</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="hal-hadiah" style="display: none; margin-top: 15px;">
+        <div class="wadah-hadiah">
+
+            <div class="kado-item">
+                <img class="foto-kecil" src="foto/diva1.jpg" alt="Foto 1">
+                <p>Cute😋</p>
+            </div>
+
+            <div class="kado-item">
+                <img class="foto-kecil" src="foto/diva2.jpg" alt="Foto 2">
+                <p>Cantik😍</p>
+            </div>
+
+            <div class="kado-item">
+                <img class="foto-kecil" src="foto/diva3.jpg" alt="Foto 3">
+                <p>Baik Hati😖</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
